@@ -1,7 +1,7 @@
 {
   "name": "writing-comments",
-  "version": "0.1.0",
-  "description": "Concise, audience-aware writing for code comments, commits, PRs, reviews and Jira",
+  "version": "0.2.0",
+  "description": "Concise, audience-aware writing for code comments, commits, PRs, reviews and issue trackers (Jira, Plane), in English, Spanish or the language your team uses",
   "author": {
     "name": "Juan Carlos Pulido",
     "email": "juancpulidos@gmail.com"

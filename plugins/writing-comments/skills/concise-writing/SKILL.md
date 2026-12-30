@@ -1,6 +1,6 @@
 ---
 name: concise-writing
-description: Rules for writing short, clear text other people read - code comments, commit messages, PR descriptions, PR reviews, Jira/issue tickets and comments, and team messages. Use whenever drafting or editing any of these, before showing the draft.
+description: Rules for writing short, clear text other people read - code comments, commit messages, PR descriptions, PR reviews, Jira/Plane/issue tickets and comments, and team messages, in any language. Use whenever drafting or editing any of these, before showing the draft.
 ---
 
 # Concise writing
@@ -16,14 +16,14 @@ Short but clear. Every sentence must earn its place for the person who reads it.
 - **No padding**: no praise openers ("Nice work", "Great job"), no closing summaries, no emojis, no hedging chains.
 - **Corrections just correct.** State what is true now. Do not announce the earlier mistake, do not add unrequested alternatives.
 - **Leave out** internal decisions, dates or commitments, evidence and names the user did not ask to include.
-- **Draft first.** Anything that leaves the machine (Jira, PR, review, chat) is shown to the user and published only on explicit OK. Mentions notify at once, so this matters most there.
-- **Match the repo or team convention** (templates, prefixes, language) over these defaults.
+- **Draft first.** Anything that leaves the machine (Jira, Plane, PR, review, chat) is shown to the user and published only on explicit OK. Mentions notify at once, so this matters most there.
+- **Language.** Use the language the user asks for; otherwise the one the repo, ticket or thread already uses. Spanish is fine even when the code is in English.
+- **Match the repo or team convention** (templates, prefixes) over these defaults.
 
 ## Code comments
 
 - Default: no comment. Add one only for a non-obvious WHY (business rule, workaround, race, platform quirk).
 - One line. Two short lines only if truly needed. Never a paragraph or a header block.
-- Comments may be in Spanish even when the code is in English. Follow the language the repo already uses.
 - Never restate the code ("checks if X is null", "calls Y then Z").
 - Long context goes in the commit or PR, not the code.
 - Touch only comments in code you are changing; leave existing ones alone.
@@ -51,7 +51,7 @@ Short but clear. Every sentence must earn its place for the person who reads it.
 - On code or platforms the user does not know well, phrase notes as questions ("could you check...?").
 - Ask before choosing comment vs request changes.
 
-## Jira and issue trackers (product audience)
+## Jira, Plane and other issue trackers (product audience)
 
 - Plain language. No code, file, function or variable names unless strictly needed to act.
 - Bug ticket description: only the observed issue - what the user sees, where, an example, expected behavior. Findings and root cause go in later comments.
@@ -67,7 +67,7 @@ Short but clear. Every sentence must earn its place for the person who reads it.
 
 1. Could 30% be cut without losing meaning? Cut it.
 2. Does any sentence repeat the code, diff or ticket? Remove it.
-3. Jira text: would a PM understand every line? Any code left?
+3. Issue tracker text: would a PM understand every line? Any code left?
 4. Code comment: is it WHY, and is it one line?
 
 See [examples.md](examples.md) for before/after pairs.

@@ -1,0 +1,14 @@
+{
+  "name": "juancpulidos",
+  "owner": {
+    "name": "Juan Carlos Pulido",
+    "email": "juancpulidos@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "writing-comments",
+      "source": "./plugins/writing-comments",
+      "description": "Concise, audience-aware writing for code comments, commits, PRs, reviews and Jira"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "writing-comments",
+  "version": "0.1.0",
+  "description": "Concise, audience-aware writing for code comments, commits, PRs, reviews and Jira",
+  "author": {
+    "name": "Juan Carlos Pulido",
+    "email": "juancpulidos@gmail.com"
+  }
+}
